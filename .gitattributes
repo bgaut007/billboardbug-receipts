@@ -1,0 +1,9 @@
+# Keep JSON/JS bytes stable across Windows/macOS/Linux checkouts.
+* text=auto eol=lf
+*.json -text
+*.js -text
+*.pdf binary
+*.md text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.css text eol=lf

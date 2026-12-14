@@ -1,0 +1,87 @@
+{
+ "batchId": "batch-000007",
+ "headSeq": 7,
+ "publicBundleSchemaVersion": "1.2.0",
+ "status": "anchored",
+ "summaries": [
+  {
+   "record": {
+    "actionType": "blob.upload",
+    "anchor": {
+     "contract": "0xbeEF5017B84cD69c934dff6f4cb44C6f85365Ed8",
+     "headSeq": 7,
+     "network": "base-sepolia",
+     "type": "testnet"
+    },
+    "day": "2026-10-29",
+    "decision": "allowed",
+    "inclusion": {
+     "batchId": "batch-000007",
+     "inclusionPath": [
+      "e30bebeb6d18aac6ff784b7d048120a1f4da7717e396fcd6fa5fabd909c8d97f"
+     ],
+     "leafIndex": 0,
+     "root": "sha256:0b96bbcf8559cf892afce2b7ba194debc80c395e843446cdcec3f531352d4578",
+     "treeHeadDigest": "sha256:94e827564c2a8f9fc4d8ceb831fd973ca1f6e42f12cd778225440cc36ff8dc4d",
+     "treeSize": 2
+    },
+    "keyFingerprint": "sha256:47f048ff756504544d644b0e3e6d1bf9ac1e4797ce531431201a516ceb38c73a",
+    "outcome": "succeeded",
+    "reasonCodes": [],
+    "receiptId": "rcpt-act-38f9e2f2-d134-4382-957a-033f4b1f2a39",
+    "recordKind": "public-summary",
+    "recordLeafHash": "sha256:ff921b9cfd7e6bc716f1af7337350241aeb785e400d5c3a0561bd77eccf32fc9",
+    "restrictedRecordDigest": "sha256:d5ceb6d810f06a976707439b262e23d82d316473062ac29819f9847fe2ee77c6",
+    "sequence": 8,
+    "signedAt": "2026-11-06T23:29:54.107Z",
+    "summarySchemaVersion": "1.2.0"
+   },
+   "signature": {
+    "alg": "Ed25519",
+    "domain": "vertice-receipt-pilot/public-summary/1.2.0",
+    "keyId": "pilot-gateway-sig-2026-10-24b",
+    "value": "gHgND6KG6T6wjnIdH7U_cOX26KLZQOpviXhfnuq2_t7_xolrLst_cIUMfoyUzq3gid2ddVnF3eI6IT8Rnx4ZCg"
+   }
+  },
+  {
+   "record": {
+    "actionType": "placement.create",
+    "anchor": {
+     "contract": "0xbeEF5017B84cD69c934dff6f4cb44C6f85365Ed8",
+     "headSeq": 7,
+     "network": "base-sepolia",
+     "type": "testnet"
+    },
+    "day": "2026-10-29",
+    "decision": "allowed",
+    "inclusion": {
+     "batchId": "batch-000007",
+     "inclusionPath": [
+      "ff921b9cfd7e6bc716f1af7337350241aeb785e400d5c3a0561bd77eccf32fc9"
+     ],
+     "leafIndex": 1,
+     "root": "sha256:0b96bbcf8559cf892afce2b7ba194debc80c395e843446cdcec3f531352d4578",
+     "treeHeadDigest": "sha256:94e827564c2a8f9fc4d8ceb831fd973ca1f6e42f12cd778225440cc36ff8dc4d",
+     "treeSize": 2
+    },
+    "keyFingerprint": "sha256:47f048ff756504544d644b0e3e6d1bf9ac1e4797ce531431201a516ceb38c73a",
+    "outcome": "succeeded",
+    "reasonCodes": [],
+    "receiptId": "rcpt-act-984fbb33-e446-465e-b62b-7733a22241d7",
+    "recordKind": "public-summary",
+    "recordLeafHash": "sha256:e30bebeb6d18aac6ff784b7d048120a1f4da7717e396fcd6fa5fabd909c8d97f",
+    "restrictedRecordDigest": "sha256:c73b62f418f2c2eba831e08a221bd6cb5e3357bb5a6a1062b09d2e2bd5c961eb",
+    "sequence": 9,
+    "signedAt": "2026-11-06T23:29:54.115Z",
+    "summarySchemaVersion": "1.2.0"
+   },
+   "signature": {
+    "alg": "Ed25519",
+    "domain": "vertice-receipt-pilot/public-summary/1.2.0",
+    "keyId": "pilot-gateway-sig-2026-10-24b",
+    "value": "8ixG_cqHudcdGfpK1R9bvCZDy0WrrVKttrZO0RdM7THKO07GAV49t880fdnFOvtFQZ1B9nTMNtz9yAR-r_suDA"
+   }
+  }
+ ],
+ "treeSize": 2
+}

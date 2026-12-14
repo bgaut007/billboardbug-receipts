@@ -1,0 +1,220 @@
+{
+ "_what": "TreeHeadLog.head(seq) for seq 1..35, read by eth_call at a fixed block. The values a verifier reads FROM THE CHAIN; the tests use them instead of anything in a bundle.",
+ "chain": "base-sepolia",
+ "contract": "0xbeEF5017B84cD69c934dff6f4cb44C6f85365Ed8",
+ "rpc": "https://base-sepolia-rpc.publicnode.com",
+ "block": 55291942,
+ "readAt": "2026-11-06",
+ "heads": {
+  "1": {
+   "treeHeadDigest": "sha256:b0f2e9f03f11a07b75c92ad68a36180c5aaa002c1973d1fb2dd142824da09799",
+   "treeSize": 2,
+   "anchoredAt": 1793232811,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "2": {
+   "treeHeadDigest": "sha256:e056b4d812c45398b057e631881dc5aeeda1d57dd977bcc4f865ae8006e71d63",
+   "treeSize": 1,
+   "anchoredAt": 1793233411,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "3": {
+   "treeHeadDigest": "sha256:ca880a4f60d6839b736d788ec996a5a748e378ec48e17074f61fb0e4072a4094",
+   "treeSize": 1,
+   "anchoredAt": 1793234034,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "4": {
+   "treeHeadDigest": "sha256:f838ce22f310783fc43aeab4eb011f2bfb96d95ec9282d301f6125c4d8e47aa0",
+   "treeSize": 1,
+   "anchoredAt": 1793235713,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "5": {
+   "treeHeadDigest": "sha256:cbacbc313ef6e11ea26fa3cc5cca973eb8f6c31f75f6f359314b0b8146161ffa",
+   "treeSize": 1,
+   "anchoredAt": 1793236314,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "6": {
+   "treeHeadDigest": "sha256:a44159a3050cbcce8fd5d1b25377925672420196d90eebf434692ff2f2d89472",
+   "treeSize": 1,
+   "anchoredAt": 1793236925,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "7": {
+   "treeHeadDigest": "sha256:94e827564c2a8f9fc4d8ceb831fd973ca1f6e42f12cd778225440cc36ff8dc4d",
+   "treeSize": 2,
+   "anchoredAt": 1793237525,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "8": {
+   "treeHeadDigest": "sha256:f3343830802694c7fd228cb1069fa29e8e8f78d070ad87fbd746a543f322aad7",
+   "treeSize": 3,
+   "anchoredAt": 1793277161,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "9": {
+   "treeHeadDigest": "sha256:9c46303ad8a7dc4e54634b890a9c0aa1408033bf448983f525c06a9bc82726bc",
+   "treeSize": 5,
+   "anchoredAt": 1793277761,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "10": {
+   "treeHeadDigest": "sha256:5f4667eedf4b950468965f47631ced078ad3bda0c688923e804f8f810d17d3e5",
+   "treeSize": 4,
+   "anchoredAt": 1793278511,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "11": {
+   "treeHeadDigest": "sha256:6de9c066975f7dbff12d05764108caa8f82ca365b57cd00ea0eba7738fb68f11",
+   "treeSize": 1,
+   "anchoredAt": 1793279501,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "12": {
+   "treeHeadDigest": "sha256:7014425596cf1f175863412555a43286be70240f76cb99167b4674bb01986e6c",
+   "treeSize": 2,
+   "anchoredAt": 1793280102,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "13": {
+   "treeHeadDigest": "sha256:ac1ac03f796dc0cee59a5150228f012dfd2e92a2de3fbf46e0265f3baa094084",
+   "treeSize": 1,
+   "anchoredAt": 1793280702,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "14": {
+   "treeHeadDigest": "sha256:8052aecbf68fd3a71de3926295a5630df7b689aef8165d38a3c728031b907430",
+   "treeSize": 1,
+   "anchoredAt": 1793299124,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "15": {
+   "treeHeadDigest": "sha256:a9616d0dc6ac61f815c0c7ae5fb3cd86ce665786385457b5466446cba2f1cdc3",
+   "treeSize": 1,
+   "anchoredAt": 1793320938,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "16": {
+   "treeHeadDigest": "sha256:0fa1d0e842be6e43018dc6ea8c66899cf24fbeb2f73e3dac1763402a001faa1a",
+   "treeSize": 1,
+   "anchoredAt": 1793371650,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "17": {
+   "treeHeadDigest": "sha256:b81c994330f2104e7e0b91c440b5fa8db336525782bf20b0c312f1da91ca0a47",
+   "treeSize": 5,
+   "anchoredAt": 1793372730,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "18": {
+   "treeHeadDigest": "sha256:5f13ff24e03918aa8a99001b282becc0641ec2b13005d5bf331c3acca2316c74",
+   "treeSize": 1,
+   "anchoredAt": 1793376060,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "19": {
+   "treeHeadDigest": "sha256:354921e69c1e811cb660ae1f570c946b65a4bb43b52da94d41b741d7343ef46a",
+   "treeSize": 1,
+   "anchoredAt": 1793382576,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "20": {
+   "treeHeadDigest": "sha256:6cc59bb03fde9ecab6339a8ca83b8a3f0826822a45a9ec35b72ec8c7c3ffa938",
+   "treeSize": 1,
+   "anchoredAt": 1793384076,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "21": {
+   "treeHeadDigest": "sha256:0ffcf0f9467937e447f2bab65fdb8e2f61891694d209dcd5b637a1a252554901",
+   "treeSize": 1,
+   "anchoredAt": 1793394156,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "22": {
+   "treeHeadDigest": "sha256:c027bfeec000daf6c9fc0c34576fc1fdd2ecac1a45fc3163148862a7e09661ea",
+   "treeSize": 1,
+   "anchoredAt": 1793394756,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "23": {
+   "treeHeadDigest": "sha256:d6c66a18995c49ba3f378e2d7bc3e3e91231856547fd232de57a46add0965bcb",
+   "treeSize": 9,
+   "anchoredAt": 1793395356,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "24": {
+   "treeHeadDigest": "sha256:97c1dfae924cf4553b1f1fe85ea8963cf1e4a99d66e6cdf94bdf787601388280",
+   "treeSize": 1,
+   "anchoredAt": 1793397036,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "25": {
+   "treeHeadDigest": "sha256:52857b8c680da7fc28e2895057f33df4884b668a0691663f5b5b5e2e231fdd07",
+   "treeSize": 1,
+   "anchoredAt": 1793397636,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "26": {
+   "treeHeadDigest": "sha256:b1de35e5a1e3cb9d232c275afa552affc1698729b7655d8f2621c05f119b548a",
+   "treeSize": 2,
+   "anchoredAt": 1793621346,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "27": {
+   "treeHeadDigest": "sha256:f5e044019178e6151a9f254ec253d4dbc323c7d08bf6a0c66e83822d13616a2e",
+   "treeSize": 11,
+   "anchoredAt": 1793621946,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "28": {
+   "treeHeadDigest": "sha256:5d7f2998e1130a45fdc6c5ad04b9e32b223b4b5b2f641ecf95bf1f5d2a189636",
+   "treeSize": 3,
+   "anchoredAt": 1793627063,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "29": {
+   "treeHeadDigest": "sha256:9f4ba21ac7b411739e6dc3d682d72236e3632a133bc7bc807601f06fec85e3a8",
+   "treeSize": 1,
+   "anchoredAt": 1793628353,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "30": {
+   "treeHeadDigest": "sha256:6d24eb3f5051b33a50d9d74030edd5d5e419c4bfb1b286f9463cfbc8406f3a6e",
+   "treeSize": 2,
+   "anchoredAt": 1793888153,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "31": {
+   "treeHeadDigest": "sha256:5e690f731032946f1e84c7ae28551767673934a9a72626e06e17185a5af21068",
+   "treeSize": 4,
+   "anchoredAt": 1793888782,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "32": {
+   "treeHeadDigest": "sha256:97a1283901a6108daa433ab92aafb6d703a36bbd8c89aa63e346e3a96d38b2e6",
+   "treeSize": 2,
+   "anchoredAt": 1793889407,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "33": {
+   "treeHeadDigest": "sha256:1eee2c72701f1f7aa94f79077c48825fdae061fb39e95b2ad9fe8b51dc74206e",
+   "treeSize": 1,
+   "anchoredAt": 1793890007,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "34": {
+   "treeHeadDigest": "sha256:c7c99d944a828448c444a4164bc43998c41bc487f97688e8ac514aa06960ef69",
+   "treeSize": 1,
+   "anchoredAt": 1793890618,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  },
+  "35": {
+   "treeHeadDigest": "sha256:b48f8ccc9999ee2f2fc2e1b0da293430370b67c2e5ea48bd3f597abd772dbcf0",
+   "treeSize": 3,
+   "anchoredAt": 1793919632,
+   "submitter": "0x068513c3306e36751fA2a3502034a4CD0420B30f"
+  }
+ }
+}

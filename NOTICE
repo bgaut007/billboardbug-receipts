@@ -1,0 +1,49 @@
+Verification powered by Vértice Criativo.
+
+Receipt schema and test vectors licensed CC BY 4.0. Attribution: Vértice Criativo.
+
+LICENSES/Apache-2.0.txt covers (Vértice Criativo):
+  verifier/README.md
+  verifier/check_commitment.py
+  verifier/tree-heads-1-35.json
+
+LICENSES/CC-BY-4.0.txt covers:
+  Schema and vector paths (Vértice Criativo): public/SPEC-1.2.0.md
+  public/batches files (Billboardbug LLC):
+  public/batches/batch-000001.json
+  public/batches/batch-000002.json
+  public/batches/batch-000003.json
+  public/batches/batch-000004.json
+  public/batches/batch-000005.json
+  public/batches/batch-000006.json
+  public/batches/batch-000007.json
+  public/batches/batch-000008.json
+  public/batches/batch-000009.json
+  public/batches/batch-000010.json
+  public/batches/batch-000011.json
+  public/batches/batch-000012.json
+  public/batches/batch-000013.json
+  public/batches/batch-000014.json
+  public/batches/batch-000015.json
+  public/batches/batch-000016.json
+  public/batches/batch-000017.json
+  public/batches/batch-000018.json
+  public/batches/batch-000019.json
+  public/batches/batch-000020.json
+  public/batches/batch-000021.json
+  public/batches/batch-000022.json
+  public/batches/batch-000023.json
+  public/batches/batch-000024.json
+  public/batches/batch-000025.json
+  public/batches/batch-000026.json
+  public/batches/batch-000027.json
+  public/batches/batch-000028.json
+  public/batches/batch-000029.json
+  public/batches/batch-000030.json
+  public/batches/batch-000031.json
+  public/batches/batch-000032.json
+  public/batches/batch-000033.json
+  public/batches/batch-000034.json
+  public/batches/batch-000035.json
+
+Not part of this release: the primitives, the MCP server and the governed client; the signed record copies; site/; DRAFT-STATUS.md.
