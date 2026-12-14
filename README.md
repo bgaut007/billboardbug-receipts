@@ -2,6 +2,8 @@
 
 This folder is a **local draft** of the public half of the sandbox receipt export, covering receipts 1 to 79. It has **not** been published to GitHub or billboardbug.com.
 
+The signed record copies, the site and the draft status notes are not part of this release.
+
 The summaries use schema 1.2.0 (`public-summary`). Each one is a public projection: UTC day, action type, decision, outcome, opaque receipt id, inclusion proof, and the test-network anchor. Restricted records are not in this folder and must not be published.
 
 ## Contents
